@@ -1,0 +1,20 @@
+{
+  "name": "ecommerce-capstone-backend",
+  "version": "1.0.0",
+  "description": "RESTful Express & MongoDB backend for the E-Commerce Product Catalog capstone",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node utils/seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "mongoose": "^8.13.2",
+    "morgan": "^1.10.0"
+  }
+}
